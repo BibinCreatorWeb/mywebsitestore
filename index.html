@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bintang - Produk & Jasa Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Video Background -->
+    <video autoplay muted loop id="bg-video">
+        <source src="https://smail.my.id/cloud/p13V4xSk1" type="video/mp4">
+        Browser Anda tidak mendukung video background.
+    </video>
+    <div class="overlay"></div>
+    
+    <!-- Navigasi dengan Keranjang -->
+    <nav>
+        <div class="nav-left">
+            <a href="#payment">Pembayaran</a>
+            <a href="#products">Produk</a>
+            <a href="#faq">FAQ</a>
+            <a href="#testimonials">Testimoni</a>
+            <a href="#contact">Kontak</a>
+        </div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="theme-toggle" title="Ubah tema">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="cart-icon" id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Keranjang Belanja Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Item keranjang akan dimasukkan di sini oleh JavaScript -->
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">Rp 0</span>
+            </div>
+            <div class="cart-actions">
+                <button class="cart-btn checkout-btn" id="checkout-btn">
+                    <i class="fas fa-shopping-bag"></i> Checkout Sekarang
+                </button>
+                <button class="cart-btn clear-cart-btn" id="clear-cart-btn">
+                    <i class="fas fa-trash"></i> Kosongkan Keranjang
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <h1>B For? Bintang</h1>
+        <p>Produk & Jasa Digital Terpercaya</p>
+    </header>
+    
+    <!-- Bagian Pembayaran -->
+    <section id="payment">
+        <h2 class="section-title">Metode Pembayaran</h2>
+        <div class="payment-section">
+            <h3 class="payment-title">Lakukan Pembayaran Ke:</h3>
+            
+            <div class="payment-methods">
+                <div class="payment-item dana">
+                    <i class="fab fa-cc-dana"></i>
+                    <h4>DANA</h4>
+                    <p class="payment-number">085848909407</p>
+                </div>
+                
+                <div class="payment-item gopay">
+                    <i class="fas fa-wallet"></i>
+                    <h4>GOPAY</h4>
+                    <p class="payment-number">085848909407</p>
+                </div>
+            </div>
+            
+            <div class="qr-container">
+                <h4>Atau Scan QR Code Berikut:</h4>
+                <img src="https://smail.my.id/cloud/cwVasrwH1" alt="QR Code Pembayaran" onerror="this.onerror=null; this.src='https://via.placeholder.com/200x200/333/fff?text=QR+Code'">
+            </div>
+            
+            <p class="warning">⚠️ Wajib Sertakan Bukti Transfer!</p>
+            
+            <div class="proof-buttons">
+                <a href="https://wa.me/6288269905296?text=Nih%20bg%20bukti%20tf" target="_blank" class="proof-btn whatsapp">
+                    <i class="fab fa-whatsapp"></i> Kirim Bukti ke WhatsApp
+                </a>
+                <a href="https://t.me/LimitOnly_bot?start=Nih_bg_bukti_tf" target="_blank" class="proof-btn telegram">
+                    <i class="fab fa-telegram"></i> Kirim Bukti ke Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Bagian Produk -->
+    <section id="products">
+        <h2 class="section-title">Semua List Produk Yang Tersedia</h2>
+        
+        <div class="products-container">
+            <!-- Produk 1: Murbug -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://smail.my.id/cloud/iZI8mPEJ1" alt="Murbug" class="product-image" 
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/350x250/1e3799/fff?text=Murbug'">
+                    <div class="zoom-indicator">
+                        <i class="fas fa-search-plus"></i> Zoom
+                    </div>
+                    <div class="zoom-lens"></div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Murbug</h3>
+                    <p class="product-description">
+                        Mulai Harga 10k (Murbug Only) 15K (Akses Partener). Ingin lebih lanjut? Klik tombol button di bawah untuk informasi detail dan pembelian.
+                    </p>
+                    <button class="add-to-cart-btn" data-product="Murbug" data-price="10000" data-image="https://smail.my.id/cloud/iZI8mPEJ1">
+                        <i class="fas fa-cart-plus"></i> Tambah ke Keranjang (Rp 10k)
+                    </button>
+                    <div class="product-buttons">
+                        <a href="https://t.me/UserMakLuSalto" target="_blank" class="product-btn telegram">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://wa.me/6288269905296" target="_blank" class="product-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 2: Murband -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://smail.my.id/cloud/byU7Klwc1" alt="Murband" class="product-image" 
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/350x250/e84118/fff?text=Murband'">
+                    <div class="zoom-indicator">
+                        <i class="fas fa-search-plus"></i> Zoom
+                    </div>
+                    <div class="zoom-lens"></div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Murband</h3>
+                    <p class="product-description">
+                        15K For Murband All Trick Band Use New. Metode terbaru dengan hasil maksimal. Dapatkan akses penuh ke semua teknik yang tersedia.
+                    </p>
+                    <button class="add-to-cart-btn" data-product="Murband" data-price="15000" data-image="https://smail.my.id/cloud/byU7Klwc1">
+                        <i class="fas fa-cart-plus"></i> Tambah ke Keranjang (Rp 15k)
+                    </button>
+                    <div class="product-buttons">
+                        <a href="https://t.me/UserMakLuSalto" target="_blank" class="product-btn telegram">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://wa.me/6288269905296" target="_blank" class="product-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 3: Web Desain -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://smail.my.id/cloud/nWz4Ko2m1" alt="Web Desain" class="product-image" 
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/350x250/00a8ff/fff?text=Web+Desain'">
+                    <div class="zoom-indicator">
+                        <i class="fas fa-search-plus"></i> Zoom
+                    </div>
+                    <div class="zoom-lens"></div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Web Desain</h3>
+                    <p class="product-description">
+                        Mulai Harga 10K (Udah Bebas Req Sesuai Yang Lu Mau). Ingin lebih lanjut? Klik tombol button di bawah untuk konsultasi dan pemesanan.
+                    </p>
+                    <button class="add-to-cart-btn" data-product="Web Desain" data-price="10000" data-image="https://smail.my.id/cloud/nWz4Ko2m1">
+                        <i class="fas fa-cart-plus"></i> Tambah ke Keranjang (Rp 10k)
+                    </button>
+                    <div class="product-buttons">
+                        <a href="https://t.me/UserMakLuSalto" target="_blank" class="product-btn telegram">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://wa.me/6288269905296" target="_blank" class="product-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produk 4: Promt JailBreak -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="https://smail.my.id/cloud/vZ2OgLua1" alt="Promt JailBreak" class="product-image" 
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/350x250/8e44ad/fff?text=Promt+JailBreak'">
+                    <div class="zoom-indicator">
+                        <i class="fas fa-search-plus"></i> Zoom
+                    </div>
+                    <div class="zoom-lens"></div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Promt JailBreak</h3>
+                    <p class="product-description">
+                        Promt JailBreak Yang Akan Memungkin Kan Penguna Untuk Melakukan Hal ilegal Mengunakan Ai. Dapatkan akses ke prompt khusus untuk berbagai kebutuhan.
+                    </p>
+                    <button class="add-to-cart-btn" data-product="Promt JailBreak" data-price="15000" data-image="https://smail.my.id/cloud/vZ2OgLua1">
+                        <i class="fas fa-cart-plus"></i> Tambah ke Keranjang (Rp 15k)
+                    </button>
+                    <div class="product-buttons">
+                        <a href="https://t.me/UserMakLuSalto" target="_blank" class="product-btn telegram">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://wa.me/6288269905296" target="_blank" class="product-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Zoom untuk Mobile -->
+    <div class="zoom-modal" id="zoom-modal">
+        <button class="close-zoom" id="close-zoom">
+            <i class="fas fa-times"></i>
+        </button>
+        <img id="zoom-modal-image" src="" alt="Zoomed Product">
+    </div>
+
+    <!-- Social Sharing -->
+    <div class="social-sharing">
+        <a href="#" class="share-btn share-whatsapp" id="share-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="#" class="share-btn share-telegram" id="share-telegram">
+            <i class="fab fa-telegram"></i>
+        </a>
+        <a href="#" class="share-btn share-facebook" id="share-facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="share-btn share-twitter" id="share-twitter">
+            <i class="fab fa-twitter"></i>
+        </a>
+    </div>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <h2 class="section-title">Pertanyaan yang Sering Ditanyakan</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>Bagaimana cara memesan produk?</h4>
+                    <button class="faq-toggle">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                <div class="faq-answer">
+                    <p>Pilih produk yang ingin dibeli, tambahkan ke keranjang, lalu lakukan checkout. Setelah itu lakukan pembayaran dan kirim bukti transfer via WhatsApp atau Telegram.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>Berapa lama proses pengiriman?</h4>
+                    <button class="faq-toggle">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                <div class="faq-answer">
+                    <p>Untuk produk digital, pengiriman dilakukan segera setelah pembayaran dikonfirmasi (maksimal 1x24 jam). Untuk jasa web desain, proses disesuaikan dengan kompleksitas permintaan.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>Apakah ada garansi untuk produk?</h4>
+                    <button class="faq-toggle">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                <div class="faq-answer">
+                    <p>Ya, semua produk dilengkapi dengan garansi sesuai jenis produk. Untuk detail garansi, silakan hubungi kami via WhatsApp atau Telegram.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>Bagaimana jika produk tidak berfungsi?</h4>
+                    <button class="faq-toggle">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                <div class="faq-answer">
+                    <p>Jika mengalami masalah dengan produk, silakan hubungi kami via WhatsApp atau Telegram untuk mendapatkan bantuan teknis atau penggantian sesuai kebijakan garansi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section dengan Foto -->
+    <section id="testimonials">
+        <h2 class="section-title">Testimoni Pelanggan</h2>
+        <div class="testimonials-container">
+            <!-- Testimoni 1 -->
+            <div class="testimonial-card">
+                <img src="https://smail.my.id/cloud/AfTGCsm81" alt="Testimoni Promt JailBreak" class="testimonial-image" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250/00a8ff/fff?text=Testimoni+1'">
+                <div class="testimonial-content">
+                    <div class="testimonial-title">Testimoni Promt JailBreak</div>
+                    <p class="testimonial-caption">Bukti kepuasan pelanggan terhadap produk Promt JailBreak kami.</p>
+                </div>
+            </div>
+            
+            <!-- Testimoni 2 -->
+            <div class="testimonial-card">
+                <img src="https://smail.my.id/cloud/Wngn4qXW1" alt="Testimoni Promt JailBreak" class="testimonial-image" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250/00a8ff/fff?text=Testimoni+2'">
+                <div class="testimonial-content">
+                    <div class="testimonial-title">Testimoni Promt JailBreak</div>
+                    <p class="testimonial-caption">Bukti kepuasan pelanggan terhadap produk Promt JailBreak kami.</p>
+                </div>
+            </div>
+            
+            <!-- Testimoni 3 -->
+            <div class="testimonial-card">
+                <img src="https://smail.my.id/cloud/lGd7Cj9x1" alt="Testimoni Promt JailBreak" class="testimonial-image" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250/00a8ff/fff?text=Testimoni+3'">
+                <div class="testimonial-content">
+                    <div class="testimonial-title">Testimoni Promt JailBreak</div>
+                    <p class="testimonial-caption">Bukti kepuasan pelanggan terhadap produk Promt JailBreak kami.</p>
+                </div>
+            </div>
+            
+            <!-- Testimoni 4 -->
+            <div class="testimonial-card">
+                <img src="https://smail.my.id/cloud/dll6ZMRz1" alt="Testimoni Promt JailBreak" class="testimonial-image" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x250/00a8ff/fff?text=Testimoni+4'">
+                <div class="testimonial-content">
+                    <div class="testimonial-title">Testimoni Promt JailBreak</div>
+                    <p class="testimonial-caption">Bukti kepuasan pelanggan terhadap produk Promt JailBreak kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Invoice -->
+    <div class="invoice-section">
+        <h3>Butuh Invoice untuk Pembukuan?</h3>
+        <p>Kami menyediakan invoice resmi untuk setiap transaksi. Klik tombol di bawah untuk mendownload invoice.</p>
+        <a href="#" class="invoice-btn" id="download-invoice">
+            <i class="fas fa-download"></i> Download Invoice Contoh
+        </a>
+    </div>
+    
+    <!-- Bagian Terima Kasih -->
+    <section class="thanks-section">
+        <h2 class="thanks-title">Terimakasih Sudah Mampir Di Web Ini</h2>
+        <p>Kami berkomitmen memberikan pelayanan terbaik untuk semua kebutuhan digital Anda.</p>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <p class="copyright">© 2026 B For? Bintang. All rights reserved</p>
+        
+        <p style="color: #aaa; margin-bottom: 15px;">Informasi Developer:</p>
+        
+        <div class="developer-info">
+            <a href="https://t.me/AllTestiCuy" target="_blank" class="dev-link">
+                <i class="fab fa-telegram"></i> Channel Telegram
+            </a>
+            <a href="https://whatsapp.com/channel/0029Vb7Z4r5JP20zgZIXDJ0z" target="_blank" class="dev-link">
+                <i class="fab fa-whatsapp"></i> Channel WhatsApp
+            </a>
+            <a href="https://t.me/UserMakLuSalto" target="_blank" class="dev-link">
+                <i class="fab fa-telegram"></i> Telegram Pribadi
+            </a>
+            <a href="https://wa.me/6288269905296" target="_blank" class="dev-link">
+                <i class="fab fa-whatsapp"></i> WhatsApp Pribadi
+            </a>
+        </div>
+        
+        <!-- Informasi GitHub -->
+        <div class="github-info">
+            <a href="https://github.com/BibinCreatorWeb" target="_blank" class="github-link">
+                <i class="fab fa-github"></i> Kunjungi GitHub Saya
+            </a>
+        </div>
+    </footer>
+    
+    <!-- Notifikasi Toast -->
+    <div class="notification-toast" id="notification-toast">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-content">
+            <div class="toast-title" id="toast-title">Berhasil!</div>
+            <div class="toast-message" id="toast-message">Produk telah ditambahkan ke keranjang</div>
+        </div>
+        <button class="close-toast" id="close-toast">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <!-- Popup Promo -->
+    <div class="promo-popup" id="promo-popup">
+        <div class="promo-header">
+            <h3>🎉 PROMO SPESIAL! 🎉</h3>
+            <p>Dapatkan diskon 20% untuk pembelian pertama!</p>
+        </div>
+        <div class="promo-timer">
+            <div class="timer-box">
+                <div class="timer-value" id="hours">23</div>
+                <div class="timer-label">Jam</div>
+            </div>
+            <div class="timer-box">
+                <div class="timer-value" id="minutes">59</div>
+                <div class="timer-label">Menit</div>
+            </div>
+            <div class="timer-box">
+                <div class="timer-value" id="seconds">59</div>
+                <div class="timer-label">Detik</div>
+            </div>
+        </div>
+        <div class="promo-actions">
+            <button class="promo-btn claim-promo" id="claim-promo">
+                <i class="fas fa-gift"></i> Klaim Promo
+            </button>
+            <button class="promo-btn close-popup" id="close-popup">
+                Nanti Saja
+            </button>
+        </div>
+    </div>
+    
+    <!-- Newsletter Popup -->
+    <div class="newsletter-popup" id="newsletter-popup">
+        <div class="newsletter-header">
+            <h4>📧 Dapatkan Update Terbaru!</h4>
+            <button class="close-newsletter" id="close-newsletter">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <p>Berlangganan newsletter untuk mendapatkan promo dan update produk terbaru.</p>
+        <div class="newsletter-form">
+            <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Masukkan email Anda">
+            <button class="subscribe-btn" id="subscribe-btn">Subscribe</button>
+        </div>
+    </div>
+    
+    <!-- Live Chat Button -->
+    <button class="live-chat-btn" id="live-chat-btn">
+        <i class="fab fa-whatsapp"></i>
+        <div class="chat-notification" id="chat-notification">1</div>
+    </button>
+    
+    <!-- Audio untuk musik latar -->
+    <audio id="bg-music" loop>
+        <source src="https://smail.my.id/cloud/kw0fNuqQ1" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+    
+    <!-- Toast untuk info musik -->
+    <div id="music-toast" class="music-toast">
+        <i class="fas fa-music"></i>
+        <span id="music-toast-message">Musik dimulai</span>
+    </div>
+    
+    <!-- Tombol Kontrol Musik -->
+    <div class="music-control">
+        <div class="volume-slider-container">
+            <i class="fas fa-volume-down" style="color: #00a8ff;"></i>
+            <input type="range" min="0" max="1" step="0.1" value="0.3" class="volume-slider" id="volume-slider">
+            <i class="fas fa-volume-up" style="color: #00a8ff;"></i>
+        </div>
+        <button id="music-toggle" class="music-btn" title="Nyalakan/Matikan Musik">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <div class="track-info">
+            <i class="fas fa-headphones"></i>
+            <span>Lagu Latar</span>
+        </div>
+    </div>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+  </html>
